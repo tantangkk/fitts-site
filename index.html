@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Fitts — le logiciel de bilan psychomoteur</title>
+  <meta name="description" content="Fitts réunit épreuves, questionnaires, séances et factures des psychomotriciens. Les dossiers restent chiffrés sur l'ordinateur.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="polices/atkinson-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="entete">
+  <a class="marque" href="#haut" aria-label="Fitts, accueil">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><circle class="disque" cx="14" cy="14" r="13.25"/><circle class="cercle" cx="14" cy="14" r="7.5"/><circle class="point" cx="14" cy="14" r="2.75"/></svg>
+    <span>fitts</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#fonctions">Ce qu'il fait</a>
+    <a href="#confidentialite">Vos données</a>
+    <a href="#installer">Installer</a>
+  </nav>
+</header>
+
+<main id="haut">
+
+  <section class="ouverture">
+    <div class="ouverture-texte">
+      <p class="statut"><span class="pastille" aria-hidden="true"></span>Bêta 0.10, gratuite</p>
+      <h1>Vos bilans psychomoteurs, cotés et rédigés au même endroit.</h1>
+      <p class="chapeau">Fitts rassemble épreuves, questionnaires, séances et factures. Il calcule les scores, place l'enfant sur la courbe et prépare le compte rendu que vous relisez. Vos dossiers restent chiffrés sur votre ordinateur.</p>
+
+      <div class="telechargements" data-telechargements>
+        <a class="bouton principal" data-os="mac" href="https://github.com/tantangkk/fitts-site/releases/download/v0.10.0/Fitts_0.10.0_universal.dmg">
+          <svg class="logo-os" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.9 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>
+          <span><strong>Télécharger pour Mac</strong><small>macOS, puce Apple et Intel · 38 Mo</small></span>
+        </a>
+        <a class="bouton" data-os="windows" href="https://github.com/tantangkk/fitts-site/releases/download/v0.10.0/Fitts_0.10.0_x64-setup.exe">
+          <svg class="logo-os" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3zm8.3-1.1L21 3v8.6h-9.7zM3 12.4h7.4v7.1L3 18.5zm8.3 0H21V21l-9.7-1.4z"/></svg>
+          <span><strong>Télécharger pour Windows</strong><small>Windows 10 et 11 · 14 Mo</small></span>
+        </a>
+      </div>
+      <p class="avertissement">Pendant la bêta, n'y mettez que des dossiers fictifs.</p>
+    </div>
+
+    <figure class="apercu" aria-label="Exemple : un résultat placé sur la courbe des scores">
+      <div class="apercu-tete">
+        <div>
+          <p class="apercu-epreuve">Équilibre statique</p>
+          <p class="apercu-enfant">Lina, 7 ans 4 mois · exemple fictif</p>
+        </div>
+        <p class="apercu-score"><span>−1,2</span> écart-type</p>
+      </div>
+      <svg class="courbe" viewBox="0 0 480 214" role="img" aria-labelledby="courbe-titre">
+        <title id="courbe-titre">Courbe en cloche découpée en six zones ; le point de l'enfant est dans la zone d'alerte, à −1,2 écart-type.</title>
+        <defs>
+          <clipPath id="sous-courbe"><path d="M20 190 L20.0 189.1 L23.4 188.9 L30.3 188.6 L37.2 188.1 L44.1 187.4 L50.9 186.6 L57.8 185.5 L64.7 184.2 L71.6 182.5 L78.4 180.5 L85.3 178.1 L92.2 175.1 L99.1 171.7 L105.9 167.6 L112.8 162.9 L119.7 157.6 L126.6 151.5 L133.4 144.9 L140.3 137.6 L147.2 129.7 L154.1 121.3 L160.9 112.6 L167.8 103.6 L174.7 94.5 L181.6 85.5 L188.4 76.8 L195.3 68.6 L202.2 61.1 L209.1 54.4 L215.9 48.9 L222.8 44.6 L229.7 41.7 L236.6 40.2 L240.0 40.0 L243.4 40.2 L250.3 41.7 L257.2 44.6 L264.1 48.9 L270.9 54.4 L277.8 61.1 L284.7 68.6 L291.6 76.8 L298.4 85.5 L305.3 94.5 L312.2 103.6 L319.1 112.6 L325.9 121.3 L332.8 129.7 L339.7 137.6 L346.6 144.9 L353.4 151.5 L360.3 157.6 L367.2 162.9 L374.1 167.6 L380.9 171.7 L387.8 175.1 L394.7 178.1 L401.6 180.5 L408.4 182.5 L415.3 184.2 L422.2 185.5 L429.1 186.6 L435.9 187.4 L442.8 188.1 L449.7 188.6 L456.6 188.9 L460.0 189.1 L460 190 Z"/></clipPath>
+        </defs>
+        <g clip-path="url(#sous-courbe)" class="zones">
+          <rect class="z1" x="20" y="30" width="82.5" height="160"/>
+          <rect class="z2" x="102.5" y="30" width="34.4" height="160"/>
+          <rect class="z3" x="136.9" y="30" width="34.3" height="160"/>
+          <rect class="z4" x="171.2" y="30" width="137.6" height="160"/>
+          <rect class="z5" x="308.8" y="30" width="68.7" height="160"/>
+          <rect class="z6" x="377.5" y="30" width="82.5" height="160"/>
+        </g>
+        <path class="trait-courbe" d="M20.0 189.1 L23.4 188.9 L30.3 188.6 L37.2 188.1 L44.1 187.4 L50.9 186.6 L57.8 185.5 L64.7 184.2 L71.6 182.5 L78.4 180.5 L85.3 178.1 L92.2 175.1 L99.1 171.7 L105.9 167.6 L112.8 162.9 L119.7 157.6 L126.6 151.5 L133.4 144.9 L140.3 137.6 L147.2 129.7 L154.1 121.3 L160.9 112.6 L167.8 103.6 L174.7 94.5 L181.6 85.5 L188.4 76.8 L195.3 68.6 L202.2 61.1 L209.1 54.4 L215.9 48.9 L222.8 44.6 L229.7 41.7 L236.6 40.2 L240.0 40.0 L243.4 40.2 L250.3 41.7 L257.2 44.6 L264.1 48.9 L270.9 54.4 L277.8 61.1 L284.7 68.6 L291.6 76.8 L298.4 85.5 L305.3 94.5 L312.2 103.6 L319.1 112.6 L325.9 121.3 L332.8 129.7 L339.7 137.6 L346.6 144.9 L353.4 151.5 L360.3 157.6 L367.2 162.9 L374.1 167.6 L380.9 171.7 L387.8 175.1 L394.7 178.1 L401.6 180.5 L408.4 182.5 L415.3 184.2 L422.2 185.5 L429.1 186.6 L435.9 187.4 L442.8 188.1 L449.7 188.6 L456.6 188.9 L460.0 189.1"/>
+        <line class="ligne-base" x1="20" y1="190" x2="460" y2="190"/>
+        <g class="graduations">
+          <text x="102.5" y="208">−2</text><text x="171.2" y="208">−1</text><text x="240" y="208">0</text><text x="308.8" y="208">+1</text><text x="377.5" y="208">+2</text>
+        </g>
+        <g class="enfant">
+          <line x1="157.5" y1="117" x2="157.5" y2="190"/>
+          <circle class="halo" cx="157.5" cy="117" r="14"/>
+          <circle class="point-enfant" cx="157.5" cy="117" r="7"/>
+        </g>
+      </svg>
+      <figcaption class="legende">
+        <span><i class="z1"></i>Très faible</span>
+        <span><i class="z2"></i>Fragile</span>
+        <span class="actif"><i class="z3"></i>Alerte</span>
+        <span><i class="z4"></i>Moyenne</span>
+        <span><i class="z5"></i>Supérieure</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="fonctions" id="fonctions" aria-labelledby="fonctions-titre">
+    <h2 id="fonctions-titre">Moins de saisie, plus de temps avec l'enfant</h2>
+    <div class="grille-fonctions">
+      <article>
+        <h3>Le bilan se cote tout seul</h3>
+        <p>Vous entrez les résultats bruts. Fitts trouve l'étalonnage selon l'âge, calcule l'écart à la moyenne et propose les phrases du compte rendu. Vous le relisez, puis l'exportez en Word ou en PDF.</p>
+      </article>
+      <article>
+        <h3>Les questionnaires reviennent remplis</h3>
+        <p>Envoyez le questionnaire aux parents depuis votre boîte Outlook. Ils le remplissent dans le PDF ; vous le glissez dans Fitts, et les réponses sont lues et cotées.</p>
+      </article>
+      <article>
+        <h3>Votre semaine sous les yeux</h3>
+        <p>Un agenda où l'on déplace les rendez-vous à la souris, et un bloc-notes par séance que vous retrouvez à l'ouverture du dossier.</p>
+      </article>
+      <article>
+        <h3>Les factures suivent</h3>
+        <p>Notes d'honoraires numérotées, attestations pour les familles et livre des recettes, tirés des séances déjà notées.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="confidentialite" id="confidentialite" aria-labelledby="confidentialite-titre">
+    <div class="confidentialite-texte">
+      <h2 id="confidentialite-titre">Vos dossiers ne quittent pas votre ordinateur.</h2>
+      <p>Fitts n'a ni compte en ligne ni serveur. Les dossiers sont chiffrés sur votre disque et ne s'ouvrent qu'avec votre mot de passe ou votre clé de secours.</p>
+    </div>
+    <ul class="garanties">
+      <li><strong>Chiffré sur place</strong>Base de données chiffrée, mot de passe jamais enregistré en clair.</li>
+      <li><strong>Connexions éteintes au départ</strong>Fitts ne contacte Outlook que si vous l'activez, et seulement pour envoyer vos questionnaires.</li>
+      <li><strong>Sauvegarde dans le dossier de votre choix</strong>Un fichier chiffré, que vous pouvez restaurer sur un autre ordinateur.</li>
+    </ul>
+  </section>
+
+  <section class="installer" id="installer" aria-labelledby="installer-titre">
+    <h2 id="installer-titre">Installer Fitts</h2>
+    <div class="colonnes-installer">
+      <div>
+        <h3>Sur Mac</h3>
+        <ol>
+          <li>Ouvrez le fichier <code>Fitts_0.10.0_universal.dmg</code> téléchargé.</li>
+          <li>Glissez Fitts dans le dossier Applications.</li>
+          <li>Ouvrez Fitts depuis Applications. Il est signé et vérifié par Apple : il s'ouvre sans alerte.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Sur Windows</h3>
+        <ol>
+          <li>Lancez <code>Fitts_0.10.0_x64-setup.exe</code>.</li>
+          <li>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même ». L'installeur Windows n'est pas encore signé pendant la bêta.</li>
+          <li>Ouvrez Fitts depuis le menu Démarrer.</li>
+        </ol>
+      </div>
+    </div>
+    <details class="empreintes">
+      <summary>Vérifier les fichiers (empreintes SHA-256)</summary>
+      <dl>
+        <dt>Mac</dt><dd><code>e2b9fa3a2709a110f168dcb2bfcbefe787b8c79fee29c20e0f94818151d5f626</code></dd>
+        <dt>Windows</dt><dd><code>380d7cbe58bdf9e52774ac177d1745d4de27bab74dcb14c3a2db2220fa6e7e97</code></dd>
+      </dl>
+    </details>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="pied-nom">
+    <p class="marque petite"><svg viewBox="0 0 28 28" aria-hidden="true"><circle class="disque" cx="14" cy="14" r="13.25"/><circle class="cercle" cx="14" cy="14" r="7.5"/><circle class="point" cx="14" cy="14" r="2.75"/></svg><span>fitts</span></p>
+    <p>Le nom vient de la loi de Fitts : plus une cible est grande et proche, plus on l'atteint vite. C'est la règle suivie pour chaque bouton de l'application.</p>
+  </div>
+  <details class="mentions">
+    <summary>Mentions légales</summary>
+    <p><strong>Éditeur</strong> : Tanguy Bassier, [statut et adresse à compléter]. Contact : [adresse e-mail à compléter].</p>
+    <p><strong>Hébergement</strong> : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <p>Ce site ne dépose aucun cookie et ne mesure pas les visites.</p>
+    <p>Police Atkinson Hyperlegible Next, sous licence SIL Open Font License.</p>
+  </details>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

@@ -9,7 +9,8 @@ Les couleurs des zones de la courbe sont celles de l'application : ne pas les ch
 
 ## Contenu
 
-- `index.html`, `style.css`, `site.js`, `favicon.svg`, `CNAME` (www.fitts.fr)
+- `index.html`, `style.css`, `site.js`, `CNAME` (www.fitts.fr)
+- Logo « La lettre et la cible » (choisi par Tanguy le 18/12/2026, dessin de Claude (chat) pour Fitts) : `fitts-logo.svg` (en-tête et pied), `fitts-icone-claire.svg`, `site-favicon-32.png`, `site-favicon-192.png` (icône de l'onglet), `site-apple-touch-icon-180.png` (écran d'accueil d'un iPhone ou d'un iPad). Couleurs fixes, ne pas modifier.
 - `polices/` : Plus Jakarta Sans 5.3.0 (paquet @fontsource-variable, licence SIL OFL, `polices/OFL.txt`)
 
 ## À chaque nouvelle version

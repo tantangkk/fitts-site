@@ -133,7 +133,7 @@ code {
   font-size: 1.3rem;
   letter-spacing: -0.03em;
 }
-.marque svg { width: 26px; height: 26px; flex: none; }
+.marque img { display: block; width: auto; height: 30px; flex: none; }
 
 .entete nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .entete nav a {
@@ -479,7 +479,7 @@ code {
 }
 .pied-nom p { margin: 0; max-width: 36em; }
 .pied-nom .marque { margin-bottom: 8px; color: var(--encre); font-size: 1.15rem; }
-.pied-nom .marque svg { width: 22px; height: 22px; }
+.pied-nom .marque img { height: 26px; }
 .mentions summary { padding: 10px 0; cursor: pointer; color: var(--encre); font-weight: 700; }
 .mentions p { margin: 8px 0 0; }
 
